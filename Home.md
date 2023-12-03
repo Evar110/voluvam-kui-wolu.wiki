@@ -6,11 +6,10 @@ Lehe eesmärk on anda inspireeriv ning lihtsasti jälgitav õppematerjal veini v
 
 ## Kes on tiimiliikmed?
 
-Evar Valentin Pereseld
-
-Elisa Tamm
-
-Rainer Talvik
+Tiimiliikmed eesnimede tähestikulises järjekorras: 
+Elisa Tamm,
+Evar Valentin Pereseld,
+Rainer Talvik.
 
 ## Milline on tiimisisene tööjaotus?
 
@@ -31,3 +30,5 @@ Kelle kodulehele leht läheb | 27.11.2023 | 4h | Elisa
 Koosolekud | 28.11.2023 | 8h | Rainer
 Tähtaegadest kinni pidamine | 28.11.2023 | 4h | Rainer
   | kõik tähtajad <28. november | Ajakulu summa (<30 tundi rühmaliikme kohta): 68h |  
+
+Projekti lõpuks oli tööjaotus oluliselt muutunud.
